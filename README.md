@@ -5,6 +5,15 @@
 [中文文档](https://github.com/chenfan0/fideo-live-record/blob/main/README-CN.md)
 
 
+> [!TIP]
+> **Looking for an actively maintained recorder for overseas live platforms?**
+>
+> Check out **[VodKeep](https://www.vodkeep.com/en/)** — our rebuilt, actively maintained desktop app for **macOS & Windows** (also on the **[Microsoft Store](https://apps.microsoft.com/detail/9n94943b40qg)** and **[GitHub](https://github.com/vodkeep/vodkeep)**).
+> - **12 Overseas Platforms**: Twitch, YouTube Live, TikTok Live, Kick, Instagram Live, BIGO Live, TwitCasting, SHOWROOM, 17LIVE, CHZZK, SOOP, and PandaLive.
+> - **Key Upgrades**: Background auto-monitoring (keeps recording even when the screen dims/locks), original-quality local `.mp4` + toggleable `.ass` live chat subtitles, and 1-click Chrome/Edge extension login sync.
+> - **Honest Boundaries**: Free plan includes **1 room with unlimited recording time & no watermark**; runs locally on your PC (pauses if manually put to sleep/lid closed) and cannot retroactively capture already-ended streams without archives.
+> - *Note: Domestic Chinese platforms (Douyin, Bilibili, Huya, Douyu, etc.) are not included in VodKeep — please continue referring to this legacy open-source repo for those.*
+
 ## ✋🏻Introduction
 This is a **live recording software** based on `React`, `Ffmpeg`, `Electron`, `Shadcn`, `FRP`. It supports monitoring live streams, making it simple and convenient for users to record live streams and save them as MP4 videos.
 
