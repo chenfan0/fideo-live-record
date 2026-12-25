@@ -6,7 +6,7 @@
 > **需要持续维护的海外平台直播自动录制工具？**
 >
 > 欢迎使用全新重写的正式版 **[VodKeep](https://www.vodkeep.com/zh/)**（原生支持 **macOS / Windows**，已上架 **[微软应用商店 Microsoft Store](https://apps.microsoft.com/detail/9n94943b40qg)** ｜ **[官方 GitHub](https://github.com/vodkeep/vodkeep)**）：
-> - **专注 12 个海外平台**：Twitch、YouTube Live、TikTok Live、Kick、Instagram Live、BIGO Live、ツイキャス（TwitCasting）、SHOWROOM、17LIVE、CHZZK、SOOP、PandaLive。
+> - **专注 15 个海外平台**：Twitch、YouTube Live、TikTok Live、Kick、Instagram Live、BIGO Live、ツイキャス（TwitCasting）、SHOWROOM、ニコ生（Niconico Live）、ミクチャ（MixChannel）、ふわっち（Whowatch）、17LIVE、CHZZK、SOOP、PandaLive。
 > - **核心升级**：后台自动检测开播（屏幕变暗/锁屏时照常录制）、原画质本地 `.mp4` + 可自由开关的 `.ass` 实时弹幕字幕、Chrome/Edge 扩展一键同步登录态。
 > - **清晰边界**：免费版支持 **1 个房间不限时、无水印**；纯本地运行（手动休眠或合上笔记本盖子会暂停，唤醒联网后自动续监），不支持补录已结束且无回放的直播。
 > - *说明：VodKeep 不包含抖音、B站、虎牙、斗鱼等国内平台；国内平台需求请继续参考本开源旧仓库。*
@@ -14,7 +14,7 @@
 ## ✋🏻 简介
 这是一个基于`React` `Ffmpeg` `Electron` `Shadcn`, `FRP` 的**直播录制软件**。支持监控直播，可以帮助用户简单便捷的对直播进行录制并保存为MP4格式的视频。
 
-Fideo 官方网站：[https://www.fideo.site/cn](https://www.fideo.site/cn)
+官方网站（已升级迁移至 VodKeep）：[https://www.vodkeep.com/zh/](https://www.vodkeep.com/zh/)
 
 ## 已支持平台
 - [x] [YouTube](https://www.youtube.com/)
